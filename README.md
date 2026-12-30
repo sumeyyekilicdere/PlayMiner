@@ -1,6 +1,7 @@
 # PlayMiner
 FET445 Data Mining Course Project – Clustering and Classification Analysis on Google Play Store Apps (Team PlayMiner)
 # PlayMiner – Google Play Store Uygulama Analizi
+**Sunum Videosu (YouTube):** [Videoyu İzle](https://youtu.be/I1KbmU4hmYU?si=PEFIUasq1g46JaH2)
 
 Bu proje, **Veri Madenciliği (FET445)** dersi kapsamında Google Play Store'daki mobil uygulamaların hangi özelliklerle yüksek kullanıcı memnuniyetine (`Rating >= 4.5`) ulaştığını ve hangi doğal pazar segmentlerine ayrıldığını incelemektedir.
 
